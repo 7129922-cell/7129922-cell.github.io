@@ -51,10 +51,11 @@ createCollectable("steve", 1310, 660);
     createCollectable("steve", 200, 180);
     createCollectable("steve", 1100, 120);
     // TODO 4 - Create Cannons
-
-
-    
-    
+createCannon("right", 800, 150);
+createCannon("top", 350, 1000);
+    createCannon("left",320, 2000);
+    createCannon("top", 700, 2100);
+    createCannon("top", 1000, 1590);
     //////////////////////////////////
     // ONLY CHANGE ABOVE THIS POINT //
     //////////////////////////////////
